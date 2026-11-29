@@ -292,5 +292,56 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "FiddleBops 攻略与音乐游戏",
+        "url": "https://fiddlebops.work/",
+        "description": "独立的 FiddleBops 同人资料站，整理音乐混音游戏的入门指南、玩法 Wiki 和浏览器游玩入口，并说明各游戏和播放器的出处。",
+        "category": "小游戏",
+        "tags": [
+            "音乐游戏",
+            "混音",
+            "同人攻略"
+        ],
+        "submitter": {
+            "name": "DougLee",
+            "github": "DougLee"
+        },
+        "language": "en",
+        "added_date": "2026-11-29"
+    },
+    {
+        "name": "MiSide Game 同人指南",
+        "url": "https://misidegame.net/",
+        "description": "独立整理 MiSide、Mita 和相关恐怖解谜游戏的站点，提供入门攻略和版本对比，并链接 AIHASTO 的 Steam 原版。浏览器版与官方发行版分别标注。",
+        "category": "小游戏",
+        "tags": [
+            "MiSide",
+            "恐怖游戏",
+            "同人攻略"
+        ],
+        "submitter": {
+            "name": "DougLee",
+            "github": "DougLee"
+        },
+        "language": "en",
+        "added_date": "2026-11-29"
+    },
+    {
+        "name": "CurveRush.run 游戏指南",
+        "url": "https://curverush.run/",
+        "description": "独立的 Curve Rush 和同类网页游戏资料站，整理按住、松开与落地时机等操作提示及播放故障排查。Curve Rush 游戏署名 AZGames。",
+        "category": "小游戏",
+        "tags": [
+            "Curve Rush",
+            "街机",
+            "游戏攻略"
+        ],
+        "submitter": {
+            "name": "DougLee",
+            "github": "DougLee"
+        },
+        "language": "en",
+        "added_date": "2026-11-29"
     }
 ]
