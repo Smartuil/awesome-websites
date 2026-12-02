@@ -292,5 +292,19 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "Ant Games",
+        "url": "https://antgames.ai/",
+        "description": "Free original browser games with no sign-up, nothing to install, and no pay-to-win: Warship Workshop (3D warship builder & space auto battler), Bridge Stress Test (physics bridge sim), Scarecrow Smasher (arena brawler), and Star Against the Dark (orbital roguelite). / 免费原创网页游戏合集，无需注册安装、无氪金致胜。",
+        "category": "在线游戏",
+        "tags": ["在线游戏", "网页游戏", "Browser Games", "3D", "Physics", "Roguelite"],
+        "logo": "",
+        "submitter": {
+            "name": "newblockorg",
+            "github": "newblockorg"
+        },
+        "language": "en",
+        "added_date": "2026-12-02"
     }
 ]
