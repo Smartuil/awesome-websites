@@ -292,5 +292,19 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "Catplay",
+        "url": "https://catplay.games/#your-cat",
+        "description": "选一张自家猫的照片，用鼠标或手指摸摸它。挠一挠标记好的位置会冒出爱心，打开声音还能听到呼噜声。照片只在当前标签页处理。",
+        "category": "小游戏",
+        "tags": ["网页游戏", "猫咪", "互动", "休闲"],
+        "logo": "",
+        "submitter": {
+            "name": "JeffShanCha",
+            "github": "JeffShanCha"
+        },
+        "language": "en",
+        "added_date": "2026-12-17"
     }
 ]
