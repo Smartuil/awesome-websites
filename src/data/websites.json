@@ -292,5 +292,19 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
-    }
+    },
+  {
+    "name": "Japan Konbini & Vending Machine Tea Pocket Guide",
+    "url": "https://github.com/carrabre/japan-konbini-tea-pocket-guide",
+    "description": "开源 CC-BY-4.0 日本便利店与自动贩卖机瓶装茶速查指南，含常见无糖/加糖标签汉字、咖啡因对照表及可打印随身卡片（PDF/锁屏 PNG）。",
+    "category": "出行旅游",
+    "tags": ["日本旅游", "便利店", "速查指南", "开源", "免费"],
+    "logo": "https://github.com/favicon.ico",
+    "submitter": {
+      "name": "carrabre",
+      "github": "carrabre"
+    },
+    "language": "en",
+    "added_date": "2026-12-19"
+  }
 ]
