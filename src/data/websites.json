@@ -292,5 +292,25 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "PlayFind",
+        "url": "https://findasmallgametoplay.com/",
+        "description": "PlayFind 精选免费即玩的网页小游戏，免下载、免注册，按摸鱼、治愈、解谜、仅鼠标、触屏等分类浏览，支持中英日韩多语言。",
+        "category": "小游戏",
+        "tags": [
+            "小游戏",
+            "网页游戏",
+            "休闲",
+            "益智",
+            "免费"
+        ],
+        "logo": "",
+        "submitter": {
+            "name": "liuhaoyu9019",
+            "github": "liuhaoyu9019"
+        },
+        "language": "en",
+        "added_date": "2026-12-23"
     }
 ]
