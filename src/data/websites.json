@@ -292,5 +292,19 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "MinesweeperHQ 扫雷",
+        "url": "https://minesweeperhq.com/zh/",
+        "description": "在浏览器里玩扫雷，可选无猜模式。卡住时能查看下一步的推理依据，手机长按即可插旗。",
+        "category": "小游戏",
+        "tags": ["扫雷", "逻辑推理", "益智"],
+        "logo": "",
+        "submitter": {
+            "name": "jiankn",
+            "github": "jiankn"
+        },
+        "language": "zh",
+        "added_date": "2026-12-26"
     }
 ]
