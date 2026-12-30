@@ -292,5 +292,24 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "Eat the Earth Guide",
+        "url": "https://www.eattheearthguide.fyi/",
+        "description": "Independent English/Chinese companion to Eat the Earth by @jakey on Patch, with a free 15-utensil calorie calculator and 20-flavor browser-local checklist.",
+        "category": "娱乐休闲",
+        "tags": [
+            "游戏攻略",
+            "餐具计算器",
+            "风味清单",
+            "English/中文"
+        ],
+        "logo": "",
+        "submitter": {
+            "name": "jimmysenior",
+            "github": "jimmysenior"
+        },
+        "language": "en",
+        "added_date": "2026-12-30"
     }
 ]
