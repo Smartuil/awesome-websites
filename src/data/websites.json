@@ -292,5 +292,19 @@
         },
         "language": "zh",
         "added_date": "2026-04-12"
+    },
+    {
+        "name": "GenPlenty",
+        "url": "https://genplenty.com/",
+        "description": "上传商品照片并描述镜头运动来制作短视频，生成前可比较不同分辨率的积分消耗。",
+        "category": "视频处理",
+        "tags": ["图生视频", "商品摄影", "运镜"],
+        "logo": "https://genplenty.com/favicon.svg",
+        "submitter": {
+            "name": "Shakespeare Lyu",
+            "github": "ShakeLv"
+        },
+        "language": "zh",
+        "added_date": "2027-01-02"
     }
 ]
